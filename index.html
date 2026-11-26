@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oasis Beauty Hub | Chitawira, Blantyre</title>
+  <meta
+    name="description"
+    content="Oasis Beauty Hub in Chitawira, Blantyre. Makeup, nails, pedicure, waxing, body scrubbing, and wig revamping. Salon visits, walk-ins, and home service."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-monogram" aria-hidden="true">O</span>
+        <span class="brand-text">
+          <strong>Oasis Beauty Hub</strong>
+          <small>Where Beauty Meets Luxury</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#services">Services</a>
+        <a href="#why-oasis">Why Oasis</a>
+        <a href="#booking">Book &amp; Prices</a>
+        <a href="#visit" class="nav-location-link">
+          <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"
+            />
+          </svg>
+          <span>Location</span>
+        </a>
+        <a href="#booking" class="btn btn-pink btn-sm">Book Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Chitawira, Blantyre &bull; Salon, Walk-In &amp; Home Service</span>
+        <h1>Come and experience <em>beauty, relaxation</em> &amp; a little luxury.</h1>
+        <p class="hero-lead">
+          Flawless makeup, sculpted nails, soothing pedicures, silky waxing, body scrubbing, and full wig revamping
+          tailored for everyday radiance and special occasions.
+        </p>
+        <div class="hero-actions">
+          <a href="#booking" class="btn btn-pink">Book Appointment &rarr;</a>
+          <a href="#services" class="btn btn-soft">Explore Services</a>
+        </div>
+        <div class="hero-perks">
+          <span>Salon &amp; Walk-Ins</span>
+          <span>Home Service</span>
+          <span>Instant Price Quotes</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Booking Strip -->
+  <section class="quick-strip-section">
+    <div class="container">
+      <form class="quick-strip" id="quickStripForm">
+        <div class="quick-field">
+          <label for="quickService">Service</label>
+          <select id="quickService">
+            <option value="Makeup">Makeup</option>
+            <option value="Nails">Nails</option>
+            <option value="Pedicure">Pedicure</option>
+            <option value="Waxing">Waxing</option>
+            <option value="Body Scrubbing">Body Scrubbing</option>
+            <option value="Wig Revamping">Wig Revamping</option>
+          </select>
+        </div>
+
+        <div class="quick-field">
+          <label for="quickMode">Option</label>
+          <select id="quickMode">
+            <option value="Salon Visit (Chitawira)">Salon (Chitawira)</option>
+            <option value="Home Service">Home Service</option>
+            <option value="Walk-In">Walk-In</option>
+          </select>
+        </div>
+
+        <div class="quick-field">
+          <label for="quickDate">Date</label>
+          <input type="date" id="quickDate" />
+        </div>
+
+        <div class="quick-field">
+          <label for="quickTime">Time</label>
+          <input type="time" id="quickTime" />
+        </div>
+
+        <button type="submit" class="btn btn-pink quick-submit">Book Now</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Services Grid -->
+  <section class="section services-section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">Signature Menu</span>
+        <h2>Our Beauty Services</h2>
+        <p>Book your preferred treatment or inquire directly about price charges.</p>
+      </div>
+
+      <div class="services-grid" id="servicesGrid">
+        <!-- Populated via app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Oasis -->
+  <section class="section why-section" id="why-oasis">
+    <div class="container why-grid">
+      <div class="why-media">
+        <img
+          src="https://i.pinimg.com/1200x/52/01/75/520175f729f06384d4a25a428cc2dd69.jpg"
+          data-fallback="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1000&q=85"
+          alt="Radiant Black woman at Oasis Beauty Hub"
+          loading="lazy"
+          onerror="if (!this.dataset.triedFallback) { this.dataset.triedFallback = '1'; this.src = this.dataset.fallback; }"
+        />
+      </div>
+
+      <div class="why-copy">
+        <span class="eyebrow">Why Oasis Beauty Hub</span>
+        <h2>Refined Care, Relaxing Atmosphere</h2>
+        <p>
+          Based in Chitawira, Blantyre, we combine neat technique, hygienic tools, and warm hospitality — whether you
+          visit our studio, walk in, or book a home service with automatic map pin linking.
+        </p>
+
+        <div class="feature-pills">
+          <div class="feature-pill">
+            <strong>Salon &amp; Walk-Ins</strong>
+            <span>Welcoming Chitawira space</span>
+          </div>
+          <div class="feature-pill">
+            <strong>Home Service</strong>
+            <span>Auto map pin, date &amp; time</span>
+          </div>
+          <div class="feature-pill">
+            <strong>Price Enquiries</strong>
+            <span>Clear quotes before you book</span>
+          </div>
+          <div class="feature-pill">
+            <strong>Hygienic &amp; Gentle</strong>
+            <span>Careful, tailored finishes</span>
+          </div>
+        </div>
+
+        <a href="#booking" class="btn btn-pink">Book or Inquire Prices</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full Booking & Price Enquiry Form -->
+  <section class="section booking-section" id="booking">
+    <div class="container booking-wrapper">
+      <div class="section-header">
+        <span class="eyebrow">Appointments &amp; Price Charges</span>
+        <h2>Book Your Session or Ask Prices</h2>
+        <p>Fill in your details below to book an appointment or inquire about price charges.</p>
+      </div>
+
+      <form class="booking-form" id="bookingForm" novalidate>
+        <!-- Request Type Switcher -->
+        <div class="form-group">
+          <div class="segmented-control" role="group" aria-label="Request Type">
+            <button type="button" class="seg-btn active" data-request-type="Appointment Booking">
+              Book Appointment
+            </button>
+            <button type="button" class="seg-btn" data-request-type="Price Charge Enquiry">
+              Inquire Price Charges
+            </button>
+          </div>
+          <input type="hidden" id="requestType" name="requestType" value="Appointment Booking" />
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="clientName" class="form-label">Full Name <span class="req">*</span></label>
+            <input type="text" id="clientName" name="clientName" placeholder="e.g. Thandiwe Banda" required />
+          </div>
+
+          <div class="form-group">
+            <label for="clientPhone" class="form-label">Phone Number <span class="req">*</span></label>
+            <input type="tel" id="clientPhone" name="clientPhone" placeholder="e.g. 0991 234 567" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="serviceSelect" class="form-label">Service <span class="req">*</span></label>
+            <select id="serviceSelect" name="serviceSelect" required>
+              <option value="" disabled selected>Choose a service</option>
+              <option value="Makeup">Makeup</option>
+              <option value="Nails">Nails</option>
+              <option value="Pedicure">Pedicure</option>
+              <option value="Waxing">Waxing</option>
+              <option value="Body Scrubbing">Body Scrubbing</option>
+              <option value="Wig Revamping">Wig Revamping</option>
+              <option value="Multiple Services / Bridal Package">Multiple Services / Bridal Package</option>
+            </select>
+          </div>
+
+          <div class="form-group" id="serviceOptionGroup">
+            <label for="serviceMode" class="form-label">Option <span class="req">*</span></label>
+            <select id="serviceMode" name="serviceMode">
+              <option value="Salon Visit (Chitawira)">Salon Visit (Chitawira)</option>
+              <option value="Home Service">Home Service</option>
+              <option value="Walk-In">Walk-In</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Home Service Conditional Fields -->
+        <div class="home-service-panel" id="homeServiceFields" hidden>
+          <div class="form-group">
+            <label for="homeLocation" class="form-label">Home / Event Location <span class="req">*</span></label>
+            <div class="map-input-row">
+              <input
+                type="text"
+                id="homeLocation"
+                name="homeLocation"
+                placeholder="e.g. Chitawira, Naperi, Sunnyside — street or landmark"
+              />
+              <button type="button" class="btn-map" id="useCurrentLocationBtn">
+                Refresh Pin
+              </button>
+            </div>
+            <div class="map-helper-bar">
+              <span id="mapStatusText" class="map-status">Detecting location pin...</span>
+              <a
+                id="previewMapLink"
+                href="https://www.google.com/maps/place/15%C2%B048'37.6%22S+35%C2%B001'36.6%22E/@-15.8104468,35.0242576,17z/data=!3m1!4b1!4m4!3m3!8m2!3d-15.8104468!4d35.0268325?hl=en&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-preview-link"
+              >
+                View Map Pin &nearr;
+              </a>
+            </div>
+            <input type="hidden" id="googleMapsLink" name="googleMapsLink" />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="homeDate" class="form-label">Date <span class="req">*</span></label>
+              <input type="date" id="homeDate" name="homeDate" />
+            </div>
+
+            <div class="form-group">
+              <label for="homeTime" class="form-label">Time <span class="req">*</span></label>
+              <input type="time" id="homeTime" name="homeTime" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Salon / Walk-In Date & Time -->
+        <div class="form-row" id="generalScheduleFields">
+          <div class="form-group">
+            <label for="preferredDate" class="form-label">Date</label>
+            <input type="date" id="preferredDate" name="preferredDate" />
+          </div>
+
+          <div class="form-group">
+            <label for="preferredTime" class="form-label">Time</label>
+            <input type="time" id="preferredTime" name="preferredTime" />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="notes" class="form-label">Notes or Price Questions</label>
+          <textarea
+            id="notes"
+            name="notes"
+            rows="3"
+            placeholder="Share style details, wig condition, or ask about price charges..."
+          ></textarea>
+        </div>
+
+        <p class="form-error" id="formError" role="alert" hidden></p>
+
+        <button type="submit" class="btn btn-pink btn-block">
+          Submit Request
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Visit Us Section -->
+  <section class="section visit-section" id="visit">
+    <div class="container visit-inner">
+      <div>
+        <span class="eyebrow">Chitawira, Blantyre</span>
+        <h2>Visit Oasis Beauty Hub</h2>
+        <p>Salon appointments, walk-ins, and home service bookings across Blantyre.</p>
+      </div>
+
+      <div class="visit-actions">
+        <a
+          href="https://www.google.com/maps/place/15%C2%B048'37.6%22S+35%C2%B001'36.6%22E/@-15.8104468,35.0242576,17z/data=!3m1!4b1!4m4!3m3!8m2!3d-15.8104468!4d35.0268325?hl=en&entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-soft"
+        >
+          Google Maps
+        </a>
+        <a href="tel:+265995840200" class="btn btn-pink">
+          Call 0995 840 200
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <strong>Oasis Beauty Hub</strong>
+      <span>Chitawira, Blantyre &bull; &copy; <span id="year"></span></span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Icon-Only Button -->
+  <a
+    href="https://wa.me/265995840200"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-wa"
+    aria-label="Chat on WhatsApp"
+    title="Chat on WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+      <path
+        fill="currentColor"
+        d="M16.03 3C8.85 3 3 8.75 3 15.82c0 2.26.6 4.47 1.74 6.42L3 29l6.94-1.8a13.15 13.15 0 0 0 6.09 1.54h.01c7.18 0 13.02-5.75 13.02-12.82C29.06 8.75 23.22 3 16.03 3zm7.63 18.22c-.32.9-1.87 1.72-2.57 1.83-.67.1-1.52.14-2.45-.15-.56-.18-1.29-.42-2.22-.82-3.91-1.66-6.46-5.52-6.66-5.78-.2-.26-1.59-2.09-1.59-3.99 0-1.9 1.01-2.83 1.37-3.22.36-.39.78-.49 1.04-.49.26 0 .52.01.75.02.24.01.56-.09.88.67.32.78 1.1 2.64 1.2 2.83.1.19.16.41.03.67-.13.26-.2.41-.39.64-.2.22-.41.5-.59.67-.2.2-.4.41-.17.8.23.39 1.02 1.66 2.19 2.68 1.5 1.32 2.77 1.73 3.16 1.92.39.2.62.16.85-.1.23-.26.98-1.13 1.24-1.52.26-.39.52-.32.88-.19.36.13 2.29 1.07 2.68 1.26.39.2.65.29.75.46.1.16.1.95-.22 1.85z"
+      />
+    </svg>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
